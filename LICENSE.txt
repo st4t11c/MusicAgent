@@ -1,0 +1,34 @@
+Music Agent - Proprietary Software License
+==========================================
+
+Copyright (c) 2026 Music Agent. All rights reserved.
+
+TERMS OF USE:
+
+1. GRANT OF LICENSE
+   This software is licensed, not sold. The licensee is granted a personal, 
+   non-exclusive, non-transferable license to use this software on a single computer.
+
+2. RESTRICTIONS
+   - You may NOT redistribute, sublicense, or resell this software
+   - You may NOT reverse engineer, decompile, or modify the source code
+   - You may NOT use this software for commercial purposes without written permission
+   - You may NOT remove or alter any proprietary notices
+
+3. THIRD-PARTY COMPONENTS
+   This software includes components licensed under GPL/LGPL:
+   - yt-dlp (GPL-3.0): YouTube video downloading
+   - FFmpeg (GPL/LGPL): Video and audio conversion
+   
+   For these components, their respective licenses apply to those portions.
+
+4. DISCLAIMER
+   This software is provided "AS IS" without warranty of any kind, express or implied.
+   The author is not responsible for any damages or legal issues arising from use.
+
+5. YOUTUBE COMPLIANCE
+   Users must comply with YouTube's Terms of Service when downloading content.
+   This software is for personal use only.
+
+========================================
+For license inquiries or commercial use, contact the developer.
